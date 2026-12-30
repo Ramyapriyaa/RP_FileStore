@@ -18,26 +18,26 @@ from logging.handlers import RotatingFileHandler
 #rohit_1888 on Tg
 #--------------------------------------------
 #Bot token @Botfather
-TG_BOT_TOKEN = os.environ.get("TG_BOT_TOKEN", "8085621344:AAGmcaOzY3cDHsdAXT2IToKaurOgw0Sa494")
-APP_ID = int(os.environ.get("APP_ID", "28814392")) #Your API ID from my.telegram.org
-API_HASH = os.environ.get("API_HASH", "38d09c28822aa20a56c43c4b492efba6") #Your API Hash from my.telegram.org
+TG_BOT_TOKEN = os.environ.get("TG_BOT_TOKEN", "8870900349:AAEqThT81FXQj5ptKG3vvrJsX2-c8sNz5Qc")
+APP_ID = int(os.environ.get("APP_ID", "21324439")) #Your API ID from my.telegram.org
+API_HASH = os.environ.get("API_HASH", "13e9b92d5d75fd5c8919ee18d9f8f8ac") #Your API Hash from my.telegram.org
 #--------------------------------------------
 
-CHANNEL_ID = int(os.environ.get("CHANNEL_ID", "-1002293652266")) #Your db channel Id
-OWNER = os.environ.get("OWNER", "Ajaytrams22") # Owner username without @
-OWNER_ID = int(os.environ.get("OWNER_ID", "7228509851")) # Owner id
+CHANNEL_ID = int(os.environ.get("CHANNEL_ID", "-1004424127035")) #Your db channel Id
+OWNER = os.environ.get("OWNER", "RP_Thiraii_Cloud") # Owner username without @
+OWNER_ID = int(os.environ.get("OWNER_ID", "8816817702")) # Owner id
 #--------------------------------------------
 PORT = os.environ.get("PORT", "8001")
 #--------------------------------------------
-DB_URI = os.environ.get("DATABASE_URL", "mongodb+srv://ajflixhubsssssssss:ajaytrams@cluster0.oes23.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0")
-DB_NAME = os.environ.get("DATABASE_NAME", "ajflixhubsssssssss")
+DB_URI = os.environ.get("DATABASE_URL", "mongodb+srv://thavidiya_sreevarshini:yngjRNTM3hQcoRwv@cluster0.nojxyr3.mongodb.net/")
+DB_NAME = os.environ.get("DATABASE_NAME", "thavidiya_sreevarshini")
 #--------------------------------------------
 FSUB_LINK_EXPIRY = int(os.getenv("FSUB_LINK_EXPIRY", "0"))  # 0 means no expiry
-BAN_SUPPORT = os.environ.get("BAN_SUPPORT", "https://t.me/ajaytrams22")
+BAN_SUPPORT = os.environ.get("BAN_SUPPORT", "https://t.me/RP_Thiraii_Cloud")
 TG_BOT_WORKERS = int(os.environ.get("TG_BOT_WORKERS", "200"))
 #--------------------------------------------
-START_PIC = os.environ.get("START_PIC", "https://graph.org/file/459d7f73407f31176a969-df00965d50de84f8da.jpg")
-FORCE_PIC = os.environ.get("FORCE_PIC", "https://graph.org/file/81fc0f241bd48043abd6e-a6731acd0114b4d303.jpg")
+START_PIC = os.environ.get("START_PIC", "")
+FORCE_PIC = os.environ.get("FORCE_PIC", "")
 
 #--------------------------------------------
 SHORTLINK_URL = os.environ.get("SHORTLINK_URL", "arolinks.com")
@@ -45,12 +45,12 @@ SHORTLINK_API = os.environ.get("SHORTLINK_API", "2acd9fbb9d3c10afb314d621e7b5de5
 TUT_VID = os.environ.get("TUT_VID","https://t.me/How_To_Open_LinkCents_Linkz/2")
 SHORT_MSG = "<b>⌯ Here is Your Download Link, Must Watch Tutorial Before Clicking On Download...</b>"
 
-SHORTENER_PIC = os.environ.get("SHORTENER_PIC", "https://graph.org/file/4c23bf19902aeda6c1d04-295b26c3239431de8d.jpg")
+SHORTENER_PIC = os.environ.get("SHORTENER_PIC", "")
 #--------------------------------------------
 
 #--------------------------------------------
-HELP_TXT = "<b><blockquote>ᴛʜɪs ɪs ᴀɴ ғɪʟᴇ ᴛᴏ ʟɪɴᴋ ʙᴏᴛ ᴡᴏʀᴋ ғᴏʀ @Aj_Flix_Hub\n\n❏ ʙᴏᴛ ᴄᴏᴍᴍᴀɴᴅs\n├/start : sᴛᴀʀᴛ ᴛʜᴇ ʙᴏᴛ\n├/about : ᴏᴜʀ Iɴғᴏʀᴍᴀᴛɪᴏɴ\n└/help : ʜᴇʟᴘ ʀᴇʟᴀᴛᴇᴅ ʙᴏᴛ\n\n sɪᴍᴘʟʏ ᴄʟɪᴄᴋ ᴏɴ ʟɪɴᴋ ᴀɴᴅ sᴛᴀʀᴛ ᴛʜᴇ ʙᴏᴛ ᴊᴏɪɴ ʙᴏᴛʜ ᴄʜᴀɴɴᴇʟs ᴀɴᴅ ᴛʀʏ ᴀɢᴀɪɴ ᴛʜᴀᴛs ɪᴛ.....!\n\n ᴅᴇᴠᴇʟᴏᴘᴇᴅ ʙʏ <a href=https://t.me/ajaytrams>ᴀᴊᴀʏ ᴛʀᴀᴍs</a></blockquote></b>"
-ABOUT_TXT = "<b><blockquote>◈ ᴄʀᴇᴀᴛᴏʀ: <a href=https://t.me/Ajaytrams>ᴀᴊᴀʏ ᴛʀᴀᴍs</a>\n◈ ꜰᴏᴜɴᴅᴇʀ ᴏꜰ : <a href=https://t.me/Aj_Flix_Hub>ᴀᴊ ғʟɪx ʜᴜʙ</a>\n◈ ᴍᴀɪɴ ᴄʜᴀɴɴᴇʟ : <a href=https://t.me/Aj_Flix_Hub>ᴀᴊ ғʟɪx ʜᴜʙ</a>\n◈ ᴅᴇᴠᴇʟᴏᴘᴇʀ : <a href=https://t.me/ajaytrams22>ᴀᴊᴀʏ ᴛʀᴀᴍs</a></blockquote></b>"
+HELP_TXT = "<b><blockquote>ᴛʜɪs ɪs ᴀɴ ғɪʟᴇ ᴛᴏ ʟɪɴᴋ ʙᴏᴛ ᴡᴏʀᴋ ғᴏʀ @RP_Thiraii_Cloud\n\n❏ ʙᴏᴛ ᴄᴏᴍᴍᴀɴᴅs\n├/start : sᴛᴀʀᴛ ᴛʜᴇ ʙᴏᴛ\n├/about : ᴏᴜʀ Iɴғᴏʀᴍᴀᴛɪᴏɴ\n└/help : ʜᴇʟᴘ ʀᴇʟᴀᴛᴇᴅ ʙᴏᴛ\n\n sɪᴍᴘʟʏ ᴄʟɪᴄᴋ ᴏɴ ʟɪɴᴋ ᴀɴᴅ sᴛᴀʀᴛ ᴛʜᴇ ʙᴏᴛ ᴊᴏɪɴ ʙᴏᴛʜ ᴄʜᴀɴɴᴇʟs ᴀɴᴅ ᴛʀʏ ᴀɢᴀɪɴ ᴛʜᴀᴛs ɪᴛ.....!\n\n ᴅᴇᴠᴇʟᴏᴘᴇᴅ ʙʏ <a href=https://t.me/RP_Thiraii_Cloud>RP THIRAI CLOUD</a></blockquote></b>"
+ABOUT_TXT = "<b><blockquote>◈ ᴄʀᴇᴀᴛᴏʀ: <a href=https://t.me/RP_Thiraii_Cloud>RP THIRAI CLOUD</a>\n◈ ꜰᴏᴜɴᴅᴇʀ ᴏꜰ : <a href=https://t.me/Aj_Flix_Hub>ᴀᴊ ғʟɪx ʜᴜʙ</a>\n◈ ᴍᴀɪɴ ᴄʜᴀɴɴᴇʟ : <a href=https://t.me/RP_Thirai_Cloud>RP THIRAI CLOUD</a>\n◈ ᴅᴇᴠᴇʟᴏᴘᴇʀ : <a href=https://t.me/RP_Thiraii_Cloud>RP THIRAI CLOUD</a></blockquote></b>"
 #--------------------------------------------
 #--------------------------------------------
 START_MSG = os.environ.get("START_MESSAGE", "<b>ʜᴇʟʟᴏ {mention}\n\n<blockquote> ɪ ᴀᴍ ғɪʟᴇ sᴛᴏʀᴇ ʙᴏᴛ, ɪ ᴄᴀɴ sᴛᴏʀᴇ ᴘʀɪᴠᴀᴛᴇ ғɪʟᴇs ɪɴ sᴘᴇᴄɪғɪᴇᴅ ᴄʜᴀɴɴᴇʟ ᴀɴᴅ ᴏᴛʜᴇʀ ᴜsᴇʀs ᴄᴀɴ ᴀᴄᴄᴇss ɪᴛ ғʀᴏᴍ sᴘᴇᴄɪᴀʟ ʟɪɴᴋ.</blockquote></b>")
@@ -91,10 +91,10 @@ USER_REPLY_TEXT = "ʙᴀᴋᴋᴀ ! ʏᴏᴜ ᴀʀᴇ ɴᴏᴛ ᴍʏ ꜱᴇɴᴘ
 
 #==========================(BUY PREMIUM)====================#
 
-OWNER_TAG = os.environ.get("OWNER_TAG", "ajaytrams22")
+OWNER_TAG = os.environ.get("OWNER_TAG", "RP_Thiraii_Cloud")
 UPI_ID = os.environ.get("UPI_ID", "ajayswetha08@oksbi")
 QR_PIC = os.environ.get("QR_PIC", "https://graph.org/file/4cd7c7d0960197aef7627-e48c8dd3c4ab21fa5d.jpg")
-SCREENSHOT_URL = os.environ.get("SCREENSHOT_URL", f"t.me/ajaytrams22")
+SCREENSHOT_URL = os.environ.get("SCREENSHOT_URL", f"t.me/aRP_Thiraii_Cloud")
 #--------------------------------------------
 #Time and its price
 #0 Day
