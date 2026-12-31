@@ -18,7 +18,7 @@ from logging.handlers import RotatingFileHandler
 #rohit_1888 on Tg
 #--------------------------------------------
 #Bot token @Botfather
-TG_BOT_TOKEN = os.environ.get("TG_BOT_TOKEN", "8870900349:AAEqThT81FXQj5ptKG3vvrJsX2-c8sNz5Qc")
+TG_BOT_TOKEN = os.environ.get("TG_BOT_TOKEN", "")
 APP_ID = int(os.environ.get("APP_ID", "21324439")) #Your API ID from my.telegram.org
 API_HASH = os.environ.get("API_HASH", "13e9b92d5d75fd5c8919ee18d9f8f8ac") #Your API Hash from my.telegram.org
 #--------------------------------------------
@@ -29,15 +29,15 @@ OWNER_ID = int(os.environ.get("OWNER_ID", "8816817702")) # Owner id
 #--------------------------------------------
 PORT = os.environ.get("PORT", "8001")
 #--------------------------------------------
-DB_URI = os.environ.get("DATABASE_URL", "mongodb+srv://thavidiya_sreevarshini:yngjRNTM3hQcoRwv@cluster0.nojxyr3.mongodb.net/")
-DB_NAME = os.environ.get("DATABASE_NAME", "thavidiya_sreevarshini")
+DB_URI = os.environ.get("DATABASE_URL", "")
+DB_NAME = os.environ.get("DATABASE_NAME", "")
 #--------------------------------------------
 FSUB_LINK_EXPIRY = int(os.getenv("FSUB_LINK_EXPIRY", "0"))  # 0 means no expiry
 BAN_SUPPORT = os.environ.get("BAN_SUPPORT", "https://t.me/RP_Thiraii_Cloud")
 TG_BOT_WORKERS = int(os.environ.get("TG_BOT_WORKERS", "200"))
 #--------------------------------------------
-START_PIC = os.environ.get("START_PIC", "")
-FORCE_PIC = os.environ.get("FORCE_PIC", "")
+START_PIC = os.environ.get("START_PIC", "https://ibb.co/YTwYBP21")
+FORCE_PIC = os.environ.get("FORCE_PIC", "https://ibb.co/YTwYBP21")
 
 #--------------------------------------------
 SHORTLINK_URL = os.environ.get("SHORTLINK_URL", "arolinks.com")
@@ -45,7 +45,7 @@ SHORTLINK_API = os.environ.get("SHORTLINK_API", "2acd9fbb9d3c10afb314d621e7b5de5
 TUT_VID = os.environ.get("TUT_VID","https://t.me/How_To_Open_LinkCents_Linkz/2")
 SHORT_MSG = "<b>⌯ Here is Your Download Link, Must Watch Tutorial Before Clicking On Download...</b>"
 
-SHORTENER_PIC = os.environ.get("SHORTENER_PIC", "")
+SHORTENER_PIC = os.environ.get("SHORTENER_PIC", "https://ibb.co/YTwYBP21")
 #--------------------------------------------
 
 #--------------------------------------------
@@ -92,9 +92,9 @@ USER_REPLY_TEXT = "ʙᴀᴋᴋᴀ ! ʏᴏᴜ ᴀʀᴇ ɴᴏᴛ ᴍʏ ꜱᴇɴᴘ
 #==========================(BUY PREMIUM)====================#
 
 OWNER_TAG = os.environ.get("OWNER_TAG", "RP_Thiraii_Cloud")
-UPI_ID = os.environ.get("UPI_ID", "ajayswetha08@oksbi")
-QR_PIC = os.environ.get("QR_PIC", "https://graph.org/file/4cd7c7d0960197aef7627-e48c8dd3c4ab21fa5d.jpg")
-SCREENSHOT_URL = os.environ.get("SCREENSHOT_URL", f"t.me/aRP_Thiraii_Cloud")
+UPI_ID = os.environ.get("UPI_ID", "ramya.chitra.2906@okhdfcbank")
+QR_PIC = os.environ.get("QR_PIC", "https://ibb.co/1xhFSdm")
+SCREENSHOT_URL = os.environ.get("SCREENSHOT_URL", "https://t.me/RP_Thiraii_Cloud")
 #--------------------------------------------
 #Time and its price
 #0 Day
